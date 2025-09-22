@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Sobre Nosotros - Maison du gâteau</title>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Maison du gâteau</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Inicio</a></li>
+                <li><a href="productos.html" class="nav-link">Productos</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="nosotros.html" class="nav-link active">Nosotros</a></li>
+                <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+                <li><a href="login.html" class="nav-link">Iniciar Sesión</a></li>
+                <li><a href="registro.html" class="nav-link">Registro</a></li>
+                <li><a href="admin.html" class="nav-link">Admin</a></li>
+            </ul>
+            <div class="cart-icon" onclick="openCart()">
+                <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNNyAyaDR2Mkg3eiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0xNy41ODYgNWwtMS40MTQgMS40MTRMMTYuNzU4IDcgMy41NDMgNy4wMDFsLTIuODMgMTFINTh2LTJoMTIuNDU4bDEuNjEtNy4yNDdMNy4zMTQgNEgxOXYtMmgtMTMuNTE1eiIvPjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik02IDE4YzAgMS4xMDUtLjg5NSAyLTIgMnMtMi0uODk1LTItMiAuODk1LTIgMi0yIDIgLjg5NSAyIDJ6bTEyIDBjMCAxLjEwNS0uODk1IDItMiAycy0yLS44OTUtMi0yIC44OTUtMiAyLTIgMiAuODk1IDIyIi8+PC9zdmc+" alt="carrito">
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h2 class="section-title">Sobre Nosotros</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center; line-height: 1.8;">
+            <p><strong>Maison du gâteau</strong> nació de una pasión familiar por la repostería fina y artesanal. Hemos crecido con la misión de llevar alegría a cada celebración a través de sabores inolvidables y diseños únicos.</p>
+            <p style="margin-top: 1rem;">Creemos en el poder de un buen postre para crear momentos especiales. Por eso, cada uno de nuestros productos es elaborado a mano, utilizando solo ingredientes de la más alta calidad.</p>
+        </div>
+    </main>
+
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeCart()">&times;</span>
+            <h2>Carrito de Compras</h2>
+            <div id="cartItemsContainer"></div>
+            <div class="cart-total">Total: <span id="cartTotal">$0</span></div>
+            <button id="payment-button" class="btn btn-full">Proceder al Pago</button>
+        </div>
+    </div>
+    
+    <footer>
+        <p></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
